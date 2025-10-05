@@ -1,0 +1,165 @@
+/* Full-page background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('../images/bg.png'); /* path relative to public/css */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Optional overlay for readability */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.2);
+    z-index: -1;
+}
+
+/* Sidebar styling */
+.sidebar {
+    width: 220px;
+    min-height: 100vh;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Sidebar links */
+.sidebar a, .sidebar button {
+    transition: all 0.3s ease;
+    position: relative;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+/* Gradient hover with downward shift */
+.hover-home:hover,
+.hover-stalls:hover,
+.hover-about:hover {
+    background: linear-gradient(to bottom, #63A290, #A090A6, #B37367);
+    color: black;
+    transform: translateY(2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.hover-logout:hover {
+    background: linear-gradient(to bottom, #dc3545, #e74c3c, #c0392b);
+    color: black;
+    transform: translateY(2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Mobile sidebar */
+@media (max-width: 767px) {
+    #sidebar {
+        position: fixed;
+        left: -250px;
+        top: 0;
+        height: 100%;
+        width: 220px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+    #sidebar.active {
+        left: 0;
+    }
+}
+.flex-grow-2 {
+    margin-top: 170px;
+}
+
+/* Page Title */
+.menu-title {
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: #222;
+}
+
+/* Add Button */
+.btn-add {
+    background-color: #444;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.btn-add:hover {
+    background-color: #222;
+    transform: translateY(-2px);
+}
+
+/* Menu Layout: 2 fixed columns */
+.menu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* exactly 2 columns */
+    gap: 30px;
+}
+
+/* Column: stack items vertically */
+.menu-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Menu Box */
+.menu-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.menu-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 6px;
+    overflow: hidden;     
+    flex-shrink: 0;       
+    margin-right: 25px; 
+}
+
+.menu-img img {
+    width: 100%;          
+    height: 100%;          
+    object-fit: cover;     
+    display: block;        
+    border-radius: 6px;   
+}
+
+
+
+/* Info Section */
+.menu-info {
+    flex-grow: 1;
+}
+.menu-name {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+.menu-desc {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 2px 0;
+}
+.menu-price {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}

@@ -1,0 +1,168 @@
+/* Full-page background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('../images/bg.png'); /* path relative to public/css */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+ 
+/* Optional overlay for readability */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.2);
+    z-index: -1;
+}
+
+.main-content {
+        margin-left: 220px; /* same as sidebar width */
+        padding: 1rem 2rem;
+}
+
+
+/* Sidebar styling */
+.sidebar {
+    width: 220px;
+    min-height: 100vh;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Sidebar links */
+.sidebar a, .sidebar button {
+    transition: all 0.3s ease;
+    position: relative;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+/* Gradient hover with downward shift */
+.hover-home:hover,
+.hover-stalls:hover,
+.hover-about:hover {
+    background: linear-gradient(to bottom, #63A290, #A090A6, #B37367);
+    color: black;
+    transform: translateY(2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.hover-logout:hover {
+    background: linear-gradient(to bottom, #dc3545, #e74c3c, #c0392b);
+    color: black;
+    transform: translateY(2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Mobile sidebar */
+@media (max-width: 767px) {
+    #sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 220px;
+        height: 100vh;
+        background-color: #fff;
+        z-index: 1000;
+        overflow-y: auto; /* scroll if content exceeds height */
+        box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    }
+    #sidebar.active {
+        left: 0;
+    }
+}
+.flex-grow-2 {
+    margin-top: 170px;
+}
+/* Top row spacing and alignment */
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap; /* ensures stacking on mobile */
+}
+
+/* Optional: style the welcome text */
+.top-row span {
+    font-weight: 500;
+    font-size: 1rem;
+}
+.btn-search {
+    background-color: #524E4E; /* your custom color */
+    border-color: #524E4E;     /* optional: match border */
+    color: #fff;               /* text color */
+    transition: background-color 0.3s ease;
+}
+
+.btn-search:hover {
+    background-color: #524E4E; /* slightly darker on hover */
+    border-color: #524E4E;
+    color: black;
+}
+.student-meal-nav {
+    display: flex;
+    gap: 30px; /* space between each link */
+    flex-wrap: wrap; /* allows wrapping on small screens */
+    margin-bottom: 1rem;
+}
+
+.student-meal-nav a {
+    color: black; /* custom text color */
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none; 
+}
+
+.student-meal-nav a:hover {
+    background-color: #524E4E; /* optional hover color */
+    color: #fff;
+}
+.student-meal-nav .btn-primary {
+    background-color: #524E4E; /* match your color theme */
+    border-color: #524E4E;
+}
+
+.student-meal-nav .btn-primary:hover {
+    background-color: #413f3f; /* darker shade on hover */
+    border-color: #413f3f;
+}
+.food-section .card-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.food-section .card span {
+    font-size: 0.9rem;
+    color: #524E4E;
+}
+.btn-available {
+    background-color: #524E4E;  /* your custom color */
+    border-color: #524E4E;      /* match border */
+    color: #fff;                 /* text color */
+    transition: background-color 0.3s ease;
+}
+
+.btn-available:hover {
+    background-color: #413F3F;  /* slightly darker on hover */
+    border-color: #413F3F;
+    color: white;
+}
+.card {
+    height: 200px; /* smaller than default h-100 */
+}
+
+
+
+

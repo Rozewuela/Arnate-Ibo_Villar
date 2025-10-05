@@ -1,0 +1,128 @@
+/* Full-page background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('../images/bg.png'); /* path relative to public/css */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Optional overlay for readability */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.2);
+    z-index: -1;
+}
+/* Sidebar styling */
+.sidebar {
+    width: 220px;
+    min-height: 100vh;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Sidebar links */
+.sidebar a, .sidebar button {
+    transition: all 0.3s ease;
+    position: relative;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+/* Gradient hover with downward shift */
+.hover-home:hover,
+.hover-stalls:hover,
+.hover-about:hover {
+    background: linear-gradient(to bottom, #63A290, #A090A6, #B37367);
+    color: black;
+    transform: translateY(2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.hover-logout:hover {
+    background: linear-gradient(to bottom, #dc3545, #e74c3c, #c0392b);
+    color: black;
+    transform: translateY(2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Mobile sidebar */
+@media (max-width: 767px) {
+    #sidebar {
+        position: fixed;
+        left: -250px;
+        top: 0;
+        height: 100%;
+        width: 220px;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+    #sidebar.active {
+        left: 0;
+    }
+}
+.flex-grow-2 {
+    margin-top: 170px;
+}
+.about-us-title {
+        font-family: 'Rammetto One', cursive;
+        margin-bottom: 100px;
+    }
+
+.about-us-content {
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+
+
+.custom-input {
+    border: 1px solid #655F5F;
+    border-radius: 8px;
+    padding: 7px 30px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    width: 80%;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);      /* transparent glass */
+    color: #fff;                                /* white text for contrast */
+    backdrop-filter: blur(8px);                 /* blur behind the input */
+    -webkit-backdrop-filter: blur(8px);         /* Safari support */
+    font-size: 14px;
+    transition: all 0.3s ease;
+    
+    
+}
+
+.custom-input:focus {
+    border-color: #63A290;
+    box-shadow: 0 0 5px rgba(99, 162, 144, 0.5);
+    outline: none;
+}
+
+.btn-dark {
+    background-color: #333;
+    border: none;
+    border-radius: 8px;
+    margin-left: 70%;
+    margin-top: 120px;
+    width: 240px;
+}
+
+.btn-dark:hover {
+    background-color: #000;
+}
