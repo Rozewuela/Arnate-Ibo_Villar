@@ -100,6 +100,9 @@
       font-family: "Archivo", sans-serif;
       transition: all 1s ease-in-out;
       animation: buttonTransition 18s ease-in-out infinite;
+      margin: auto;
+      justify-content: center;
+      margin-left: 25%;
     }
 
     @keyframes buttonTransition {
@@ -117,6 +120,7 @@
       width: 260px;
       background: white;
       display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
       border-radius: 0 20px 20px 0;
@@ -176,4 +180,9 @@
     label{
       margin-bottom: 8px;
       margin-top: 8px;
+    }
+
+    .newAccount{
+
+
     }

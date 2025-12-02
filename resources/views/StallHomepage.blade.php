@@ -22,7 +22,7 @@
             <a href="" class="hover-home d-flex align-items-center p-3">
                 <i class="fas fa-home me-4"></i> Home
             </a>
-            <a href="{{ route('menu-list')}}" class="hover-stalls d-flex align-items-center p-3">
+            <a href="" class="hover-stalls d-flex align-items-center p-3">
                 <i class="fas fa-store me-4"></i> Menu List
             </a>
             <a href="" class="hover-about d-flex align-items-center p-3">

@@ -57,13 +57,13 @@
 
         <!-- Sidebar links -->
         <div class="flex-grow-2">
-            <a href="{{route('student.home') }}" class="hover-home d-flex align-items-center p-3">
+            <a href="" class="hover-home d-flex align-items-center p-3">
                 <i class="fas fa-home me-4"></i> Home
             </a>
-            <a href="{{ route('stall-list')}}" class="hover-stalls d-flex align-items-center p-3">
+            <a href="" class="hover-stalls d-flex align-items-center p-3">
                 <i class="fas fa-store me-4"></i> Stalls
             </a>
-            <a href="{{ route('about-us') }}" class="hover-about d-flex align-items-center p-3">
+            <a href="" class="hover-about d-flex align-items-center p-3">
                 <i class="fas fa-info-circle me-4"></i> About Us
             </a>
         </div>
